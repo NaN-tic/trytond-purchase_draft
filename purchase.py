@@ -72,6 +72,7 @@ class Purchase(metaclass=PoolMeta):
                 Move.delete(moves)
         with Transaction().set_user(0):
             Shipment.delete(shipments)
+            ShipmentReturn.cancel(shipment_return)
             ShipmentReturn.delete(shipment_return)
             InvoiceLine.delete(invoice_lines)
             Invoice.delete(invoices)
