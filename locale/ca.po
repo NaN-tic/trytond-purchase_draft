@@ -1,0 +1,7 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:purchase.purchase,allow_draft:"
+msgid "Allow Draft Purchase"
+msgstr "Permet tornar la compra a l'estat d'esborrany"
